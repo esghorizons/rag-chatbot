@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+zhipuai
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
+pandas
+tiktoken
+unstructured
+openpyxl
